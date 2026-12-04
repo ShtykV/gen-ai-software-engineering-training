@@ -193,6 +193,7 @@ This project uses the official **[`@modelcontextprotocol/server-memory`](https:/
 | **MCP Memory Plugin Active** | ![Memory Plugin Active](docs/screenshots/memory_plugin_active.png) |
 | **Stored Knowledge Graph Entries** | ![Memory Entries](docs/screenshots/memory_entries.png) |
 | **Cross-Session Memory Recall** | ![Memory Recall](docs/screenshots/memory_recall.png) |
+| **Multi-Model Documentation Generation** | ![Multi-Model Docs Generation](docs/screenshots/docs_multi-model-generation.png) |
 | **AI Prompt & Workflow** | ![AI Prompt](docs/screenshots/ai-prompt.png) |
 
 ---
