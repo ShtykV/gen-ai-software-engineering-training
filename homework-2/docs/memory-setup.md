@@ -59,8 +59,10 @@ The knowledge graph in `homework-2/.memory/memory.jsonl` tracks durable project 
 | `Homework2_ImportFormats` | `FeatureSpec` | CSV/JSON/XML parser rules, XXE protection, partial failure format |
 | `Homework2_ImplementationPlan` | `PlanStatus` | Task 1–8 checklist updated after every session |
 | `Homework2_WorkflowProtocol` | `Process` | Cross-session read/update protocol for separate task agents |
+| `Homework2_RunAndTest` | `Operations` | Setup/run commands, verified runtime versions, and Task 5 benchmarks |
+| `Homework2_PitfallsAndFixes` | `LessonsLearned` | Verified root causes and fixes (CSV line numbers, PUT override, Vite types, Windows sandbox) |
 
-Additional entities (such as `Homework2_PitfallsAndFixes` and `Homework2_Benchmarks`) are appended by subsequent sessions as tasks are completed.
+All 9 entities are connected by 8 explicit relations in `homework-2/.memory/memory.jsonl` and were updated incrementally across separate Antigravity sessions for Tasks 1–8.
 
 ## 4. Cross-Session Workflow
 
