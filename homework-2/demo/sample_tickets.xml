@@ -1,0 +1,603 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tickets>
+  <ticket>
+    <customer_id>CUST-1011-071</customer_id>
+    <customer_email>amelia.nowak@example.com</customer_email>
+    <customer_name>Amelia Nowak</customer_name>
+    <subject>Slow loading spinner on analytics widget (#71)</subject>
+    <description>The charts panel takes around 8 seconds to load and occasionally logs a minor console warning during refresh. Reference batch item 71.</description>
+    <category>technical_issue</category>
+    <priority>low</priority>
+    <status>new</status>
+    <tags>
+      <tag>performance</tag>
+      <tag>analytics</tag>
+    </tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Chrome 131</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1012-072</customer_id>
+    <customer_email>lucas.silva@example.com</customer_email>
+    <customer_name>Lucas Silva</customer_name>
+    <subject>Critical security concern: unauthorized charge on invoice (#72)</subject>
+    <description>There is a critical double charge on our company invoice and potential billing security issue. We need an urgent refund check. Reference batch item 72.</description>
+    <category>billing_question</category>
+    <priority>urgent</priority>
+    <status>in_progress</status>
+    <assigned_to>agent_alex</assigned_to>
+    <tags>
+      <tag>billing</tag>
+      <tag>refund</tag>
+      <tag>security</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <browser>Firefox 133</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1013-073</customer_id>
+    <customer_email>nadia.hassan@example.com</customer_email>
+    <customer_name>Nadia Hassan</customer_name>
+    <subject>Invoice payment failed blocking subscription renewal (#73)</subject>
+    <description>Our corporate card payment was declined and it is blocking our enterprise subscription renewal asap. Reference batch item 73.</description>
+    <category>billing_question</category>
+    <priority>high</priority>
+    <status>waiting_customer</status>
+    <assigned_to>agent_maria</assigned_to>
+    <tags>
+      <tag>invoice</tag>
+      <tag>subscription</tag>
+    </tags>
+    <metadata>
+      <source>api</source>
+      <browser>Safari 18</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1014-074</customer_id>
+    <customer_email>ethan.brooks@example.com</customer_email>
+    <customer_name>Ethan Brooks</customer_name>
+    <subject>Need VAT receipt for monthly billing statement (#74)</subject>
+    <description>Could you please resend our March invoice with our updated VAT tax ID for our accounting department? Reference batch item 74.</description>
+    <category>billing_question</category>
+    <priority>medium</priority>
+    <status>resolved</status>
+    <assigned_to>agent_sam</assigned_to>
+    <tags>
+      <tag>invoice</tag>
+      <tag>vat</tag>
+    </tags>
+    <metadata>
+      <source>chat</source>
+      <browser>Edge 131</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1015-075</customer_id>
+    <customer_email>katya.shevchenko@example.com</customer_email>
+    <customer_name>Katya Shevchenko</customer_name>
+    <subject>Minor formatting suggestion for PDF receipts (#75)</subject>
+    <description>Just a minor suggestion for the billing receipt layout: aligning the subtotal column would make it easier to read. Reference batch item 75.</description>
+    <category>billing_question</category>
+    <priority>low</priority>
+    <status>closed</status>
+    <tags>
+      <tag>billing</tag>
+      <tag>cosmetic</tag>
+    </tags>
+    <metadata>
+      <source>phone</source>
+      <browser>Mobile Safari</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1001-076</customer_id>
+    <customer_email>olena.kovalenko@example.com</customer_email>
+    <customer_name>Olena Kovalenko</customer_name>
+    <subject>Feature request: add dark mode enhancement (#76)</subject>
+    <description>It would be a great enhancement and nice to have a dark mode theme option for support agents working night shifts. Reference batch item 76.</description>
+    <category>feature_request</category>
+    <priority>low</priority>
+    <status>new</status>
+    <tags>
+      <tag>enhancement</tag>
+      <tag>ui</tag>
+      <tag>dark-mode</tag>
+    </tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Chrome 131</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1002-077</customer_id>
+    <customer_email>marcus.chen@example.com</customer_email>
+    <customer_name>Marcus Chen</customer_name>
+    <subject>Feature request: bulk CSV export for audit logs (#77)</subject>
+    <description>This is an important workflow need: please add a feature to export filtered audit logs directly to CSV format. Reference batch item 77.</description>
+    <category>feature_request</category>
+    <priority>high</priority>
+    <status>in_progress</status>
+    <assigned_to>agent_alex</assigned_to>
+    <tags>
+      <tag>feature</tag>
+      <tag>export</tag>
+      <tag>csv</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <browser>Firefox 133</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1003-078</customer_id>
+    <customer_email>sofia.rodriguez@example.com</customer_email>
+    <customer_name>Sofia Rodriguez</customer_name>
+    <subject>Suggestion: keyboard shortcuts for ticket triage (#78)</subject>
+    <description>Adding customizable keyboard shortcuts for assigning priority and status would speed up our support queue. Reference batch item 78.</description>
+    <category>feature_request</category>
+    <priority>medium</priority>
+    <status>waiting_customer</status>
+    <assigned_to>agent_maria</assigned_to>
+    <tags>
+      <tag>productivity</tag>
+      <tag>shortcuts</tag>
+    </tags>
+    <metadata>
+      <source>api</source>
+      <browser>Safari 18</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1004-079</customer_id>
+    <customer_email>david.patel@example.com</customer_email>
+    <customer_name>David Patel</customer_name>
+    <subject>Bug report: data breach risk in shared filter URL (#79)</subject>
+    <description>Critical security bug report. Steps to reproduce: 1. Share filter link. Expected: private tickets hidden. Actual: cached preview visible. Reference batch item 79.</description>
+    <category>bug_report</category>
+    <priority>urgent</priority>
+    <status>resolved</status>
+    <assigned_to>agent_sam</assigned_to>
+    <tags>
+      <tag>bug</tag>
+      <tag>security</tag>
+      <tag>repro</tag>
+    </tags>
+    <metadata>
+      <source>chat</source>
+      <browser>Edge 131</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1005-080</customer_id>
+    <customer_email>hannah.miller@example.com</customer_email>
+    <customer_name>Hannah Miller</customer_name>
+    <subject>Bug report: duplicate notifications sent on status change (#80)</subject>
+    <description>Important blocking bug report. Steps to reproduce: update ticket status twice. Expected: one email. Actual: four duplicate emails sent. Reference batch item 80.</description>
+    <category>bug_report</category>
+    <priority>high</priority>
+    <status>closed</status>
+    <tags>
+      <tag>bug</tag>
+      <tag>notifications</tag>
+    </tags>
+    <metadata>
+      <source>phone</source>
+      <browser>Mobile Safari</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1006-081</customer_id>
+    <customer_email>taras.melnyk@example.com</customer_email>
+    <customer_name>Taras Melnyk</customer_name>
+    <subject>Bug report: date picker resets timezone on save (#81)</subject>
+    <description>Steps to reproduce: select UTC+2 date and click save. Expected: saved date stays unchanged. Actual: shifts back by one day. Reference batch item 81.</description>
+    <category>bug_report</category>
+    <priority>medium</priority>
+    <status>new</status>
+    <tags>
+      <tag>bug</tag>
+      <tag>timezone</tag>
+    </tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Chrome 131</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1007-082</customer_id>
+    <customer_email>claire.dubois@example.com</customer_email>
+    <customer_name>Claire Dubois</customer_name>
+    <subject>Bug report: cosmetic alignment issue on footer (#82)</subject>
+    <description>Minor cosmetic defect. Steps to reproduce: resize window to 768px. Expected: centered links. Actual: right link wraps awkwardly. Reference batch item 82.</description>
+    <category>bug_report</category>
+    <priority>low</priority>
+    <status>in_progress</status>
+    <assigned_to>agent_alex</assigned_to>
+    <tags>
+      <tag>bug</tag>
+      <tag>cosmetic</tag>
+      <tag>responsive</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <browser>Firefox 133</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1008-083</customer_id>
+    <customer_email>kenji.tanaka@example.com</customer_email>
+    <customer_name>Kenji Tanaka</customer_name>
+    <subject>Question about holiday support office hours (#83)</subject>
+    <description>Hello team, could you let us know your upcoming holiday schedule and general customer support availability hours? Reference batch item 83.</description>
+    <category>other</category>
+    <priority>medium</priority>
+    <status>waiting_customer</status>
+    <assigned_to>agent_maria</assigned_to>
+    <tags>
+      <tag>general</tag>
+      <tag>hours</tag>
+    </tags>
+    <metadata>
+      <source>api</source>
+      <browser>Safari 18</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1009-084</customer_id>
+    <customer_email>priya.nair@example.com</customer_email>
+    <customer_name>Priya Nair</customer_name>
+    <subject>Partnership inquiry for annual community event (#84)</subject>
+    <description>We are organizing a developer meetup next quarter and would love to discuss a minor community sponsorship opportunity. Reference batch item 84.</description>
+    <category>other</category>
+    <priority>low</priority>
+    <status>resolved</status>
+    <assigned_to>agent_sam</assigned_to>
+    <tags>
+      <tag>community</tag>
+      <tag>inquiry</tag>
+    </tags>
+    <metadata>
+      <source>chat</source>
+      <browser>Edge 131</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1010-085</customer_id>
+    <customer_email>liam.oconnor@example.com</customer_email>
+    <customer_name>Liam O'Connor</customer_name>
+    <subject>Cannot login after 2FA password reset (#85)</subject>
+    <description>I can't access my account after resetting my password. The 2FA verification code never arrives and login fails repeatedly. Reference batch item 85.</description>
+    <category>account_access</category>
+    <priority>urgent</priority>
+    <status>closed</status>
+    <tags>
+      <tag>login</tag>
+      <tag>2fa</tag>
+      <tag>security</tag>
+    </tags>
+    <metadata>
+      <source>phone</source>
+      <browser>Mobile Safari</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1011-086</customer_id>
+    <customer_email>amelia.nowak@example.com</customer_email>
+    <customer_name>Amelia Nowak</customer_name>
+    <subject>Account locked out on SSO login (#86)</subject>
+    <description>Our team is blocking on SSO authentication because multiple accounts were locked out unexpectedly this morning asap. Reference batch item 86.</description>
+    <category>account_access</category>
+    <priority>high</priority>
+    <status>new</status>
+    <tags>
+      <tag>sso</tag>
+      <tag>locked-out</tag>
+    </tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Chrome 131</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1012-087</customer_id>
+    <customer_email>lucas.silva@example.com</customer_email>
+    <customer_name>Lucas Silva</customer_name>
+    <subject>Password reset link expired immediately (#87)</subject>
+    <description>When I click the password reset email link it says the token is expired. Please help me regain login access. Reference batch item 87.</description>
+    <category>account_access</category>
+    <priority>medium</priority>
+    <status>in_progress</status>
+    <assigned_to>agent_alex</assigned_to>
+    <tags>
+      <tag>password</tag>
+      <tag>reset</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <browser>Firefox 133</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1013-088</customer_id>
+    <customer_email>nadia.hassan@example.com</customer_email>
+    <customer_name>Nadia Hassan</customer_name>
+    <subject>Minor typo on 2FA setup instructions (#88)</subject>
+    <description>Just a minor cosmetic note about the login recovery page: the backup code hint has a small typo in the helper text. Reference batch item 88.</description>
+    <category>account_access</category>
+    <priority>low</priority>
+    <status>waiting_customer</status>
+    <assigned_to>agent_maria</assigned_to>
+    <tags>
+      <tag>2fa</tag>
+      <tag>docs</tag>
+    </tags>
+    <metadata>
+      <source>api</source>
+      <browser>Safari 18</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1014-089</customer_id>
+    <customer_email>ethan.brooks@example.com</customer_email>
+    <customer_name>Ethan Brooks</customer_name>
+    <subject>Production down with 500 internal server error (#89)</subject>
+    <description>Critical outage: our main dashboard is production down and every API request crashes with HTTP 500 timeout errors. Reference batch item 89.</description>
+    <category>technical_issue</category>
+    <priority>urgent</priority>
+    <status>resolved</status>
+    <assigned_to>agent_sam</assigned_to>
+    <tags>
+      <tag>outage</tag>
+      <tag>500-error</tag>
+      <tag>api</tag>
+    </tags>
+    <metadata>
+      <source>chat</source>
+      <browser>Edge 131</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1015-090</customer_id>
+    <customer_email>katya.shevchenko@example.com</customer_email>
+    <customer_name>Katya Shevchenko</customer_name>
+    <subject>Webhook sync failing with connection timeout (#90)</subject>
+    <description>This is important and blocking our daily pipeline: outbound webhooks fail with a timeout and broken payload error. Reference batch item 90.</description>
+    <category>technical_issue</category>
+    <priority>high</priority>
+    <status>closed</status>
+    <tags>
+      <tag>webhook</tag>
+      <tag>timeout</tag>
+    </tags>
+    <metadata>
+      <source>phone</source>
+      <browser>Mobile Safari</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1001-091</customer_id>
+    <customer_email>olena.kovalenko@example.com</customer_email>
+    <customer_name>Olena Kovalenko</customer_name>
+    <subject>Mobile app crashes when exporting PDF report (#91)</subject>
+    <description>Whenever I generate a quarterly summary PDF the mobile app crashes with an unexpected error and closes. Reference batch item 91.</description>
+    <category>technical_issue</category>
+    <priority>medium</priority>
+    <status>new</status>
+    <tags>
+      <tag>crash</tag>
+      <tag>pdf</tag>
+      <tag>mobile</tag>
+    </tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Chrome 131</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1002-092</customer_id>
+    <customer_email>marcus.chen@example.com</customer_email>
+    <customer_name>Marcus Chen</customer_name>
+    <subject>Slow loading spinner on analytics widget (#92)</subject>
+    <description>The charts panel takes around 8 seconds to load and occasionally logs a minor console warning during refresh. Reference batch item 92.</description>
+    <category>technical_issue</category>
+    <priority>low</priority>
+    <status>in_progress</status>
+    <assigned_to>agent_alex</assigned_to>
+    <tags>
+      <tag>performance</tag>
+      <tag>analytics</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <browser>Firefox 133</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1003-093</customer_id>
+    <customer_email>sofia.rodriguez@example.com</customer_email>
+    <customer_name>Sofia Rodriguez</customer_name>
+    <subject>Critical security concern: unauthorized charge on invoice (#93)</subject>
+    <description>There is a critical double charge on our company invoice and potential billing security issue. We need an urgent refund check. Reference batch item 93.</description>
+    <category>billing_question</category>
+    <priority>urgent</priority>
+    <status>waiting_customer</status>
+    <assigned_to>agent_maria</assigned_to>
+    <tags>
+      <tag>billing</tag>
+      <tag>refund</tag>
+      <tag>security</tag>
+    </tags>
+    <metadata>
+      <source>api</source>
+      <browser>Safari 18</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1004-094</customer_id>
+    <customer_email>david.patel@example.com</customer_email>
+    <customer_name>David Patel</customer_name>
+    <subject>Invoice payment failed blocking subscription renewal (#94)</subject>
+    <description>Our corporate card payment was declined and it is blocking our enterprise subscription renewal asap. Reference batch item 94.</description>
+    <category>billing_question</category>
+    <priority>high</priority>
+    <status>resolved</status>
+    <assigned_to>agent_sam</assigned_to>
+    <tags>
+      <tag>invoice</tag>
+      <tag>subscription</tag>
+    </tags>
+    <metadata>
+      <source>chat</source>
+      <browser>Edge 131</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1005-095</customer_id>
+    <customer_email>hannah.miller@example.com</customer_email>
+    <customer_name>Hannah Miller</customer_name>
+    <subject>Need VAT receipt for monthly billing statement (#95)</subject>
+    <description>Could you please resend our March invoice with our updated VAT tax ID for our accounting department? Reference batch item 95.</description>
+    <category>billing_question</category>
+    <priority>medium</priority>
+    <status>closed</status>
+    <tags>
+      <tag>invoice</tag>
+      <tag>vat</tag>
+    </tags>
+    <metadata>
+      <source>phone</source>
+      <browser>Mobile Safari</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1006-096</customer_id>
+    <customer_email>taras.melnyk@example.com</customer_email>
+    <customer_name>Taras Melnyk</customer_name>
+    <subject>Minor formatting suggestion for PDF receipts (#96)</subject>
+    <description>Just a minor suggestion for the billing receipt layout: aligning the subtotal column would make it easier to read. Reference batch item 96.</description>
+    <category>billing_question</category>
+    <priority>low</priority>
+    <status>new</status>
+    <tags>
+      <tag>billing</tag>
+      <tag>cosmetic</tag>
+    </tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Chrome 131</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1007-097</customer_id>
+    <customer_email>claire.dubois@example.com</customer_email>
+    <customer_name>Claire Dubois</customer_name>
+    <subject>Feature request: add dark mode enhancement (#97)</subject>
+    <description>It would be a great enhancement and nice to have a dark mode theme option for support agents working night shifts. Reference batch item 97.</description>
+    <category>feature_request</category>
+    <priority>low</priority>
+    <status>in_progress</status>
+    <assigned_to>agent_alex</assigned_to>
+    <tags>
+      <tag>enhancement</tag>
+      <tag>ui</tag>
+      <tag>dark-mode</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <browser>Firefox 133</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1008-098</customer_id>
+    <customer_email>kenji.tanaka@example.com</customer_email>
+    <customer_name>Kenji Tanaka</customer_name>
+    <subject>Feature request: bulk CSV export for audit logs (#98)</subject>
+    <description>This is an important workflow need: please add a feature to export filtered audit logs directly to CSV format. Reference batch item 98.</description>
+    <category>feature_request</category>
+    <priority>high</priority>
+    <status>waiting_customer</status>
+    <assigned_to>agent_maria</assigned_to>
+    <tags>
+      <tag>feature</tag>
+      <tag>export</tag>
+      <tag>csv</tag>
+    </tags>
+    <metadata>
+      <source>api</source>
+      <browser>Safari 18</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1009-099</customer_id>
+    <customer_email>priya.nair@example.com</customer_email>
+    <customer_name>Priya Nair</customer_name>
+    <subject>Suggestion: keyboard shortcuts for ticket triage (#99)</subject>
+    <description>Adding customizable keyboard shortcuts for assigning priority and status would speed up our support queue. Reference batch item 99.</description>
+    <category>feature_request</category>
+    <priority>medium</priority>
+    <status>resolved</status>
+    <assigned_to>agent_sam</assigned_to>
+    <tags>
+      <tag>productivity</tag>
+      <tag>shortcuts</tag>
+    </tags>
+    <metadata>
+      <source>chat</source>
+      <browser>Edge 131</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1010-100</customer_id>
+    <customer_email>liam.oconnor@example.com</customer_email>
+    <customer_name>Liam O'Connor</customer_name>
+    <subject>Bug report: data breach risk in shared filter URL (#100)</subject>
+    <description>Critical security bug report. Steps to reproduce: 1. Share filter link. Expected: private tickets hidden. Actual: cached preview visible. Reference batch item 100.</description>
+    <category>bug_report</category>
+    <priority>urgent</priority>
+    <status>closed</status>
+    <tags>
+      <tag>bug</tag>
+      <tag>security</tag>
+      <tag>repro</tag>
+    </tags>
+    <metadata>
+      <source>phone</source>
+      <browser>Mobile Safari</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+</tickets>

@@ -1,0 +1,63 @@
+[
+  {
+    "customer_id": "CUST-1006-051",
+    "customer_email": "taras.melnyk@example.com",
+    "customer_name": "Taras Melnyk",
+    "subject": "Critical security concern: unauthorized charge on invoice (#51)",
+    "description": "There is a critical double charge on our company invoice and potential billing security issue. We need an urgent refund check. Reference batch item 51.",
+    "category": "billing_question",
+    "priority": "urgent",
+    "status": "new",
+    "assigned_to": null,
+    "tags": [
+      "billing",
+      "refund",
+      "security"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Chrome 131",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1007-052",
+    "customer_email": "claire.dubois@example.com",
+    "customer_name": "Claire Dubois",
+    "subject": "Invoice payment failed blocking subscription renewal (#52)",
+    "description": "Our corporate card payment was declined and it is blocking our enterprise subscription renewal asap. Reference batch item 52.",
+    "category": "billing_question",
+    "priority": "high",
+    "status": "in_progress",
+    "assigned_to": "agent_alex",
+    "tags": [
+      "invoice",
+      "subscription"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Firefox 133",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1008-053",
+    "customer_email": "kenji.tanaka@example.com",
+    "customer_name": "Kenji Tanaka",
+    "subject": "Need VAT receipt for monthly billing statement (#53)",
+    "description": "Could you please resend our March invoice with our updated VAT tax ID for our accounting department? Reference batch item 53.",
+    "category": "billing_question",
+    "priority": "medium",
+    "status": "waiting_customer",
+    "assigned_to": "agent_maria",
+    "tags": [
+      "invoice",
+      "vat"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari 18",
+      "device_type": "mobile"
+    }
+  }
+]
