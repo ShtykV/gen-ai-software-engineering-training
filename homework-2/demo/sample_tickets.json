@@ -1,0 +1,410 @@
+[
+  {
+    "customer_id": "CUST-1006-051",
+    "customer_email": "taras.melnyk@example.com",
+    "customer_name": "Taras Melnyk",
+    "subject": "Critical security concern: unauthorized charge on invoice (#51)",
+    "description": "There is a critical double charge on our company invoice and potential billing security issue. We need an urgent refund check. Reference batch item 51.",
+    "category": "billing_question",
+    "priority": "urgent",
+    "status": "new",
+    "assigned_to": null,
+    "tags": [
+      "billing",
+      "refund",
+      "security"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Chrome 131",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1007-052",
+    "customer_email": "claire.dubois@example.com",
+    "customer_name": "Claire Dubois",
+    "subject": "Invoice payment failed blocking subscription renewal (#52)",
+    "description": "Our corporate card payment was declined and it is blocking our enterprise subscription renewal asap. Reference batch item 52.",
+    "category": "billing_question",
+    "priority": "high",
+    "status": "in_progress",
+    "assigned_to": "agent_alex",
+    "tags": [
+      "invoice",
+      "subscription"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Firefox 133",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1008-053",
+    "customer_email": "kenji.tanaka@example.com",
+    "customer_name": "Kenji Tanaka",
+    "subject": "Need VAT receipt for monthly billing statement (#53)",
+    "description": "Could you please resend our March invoice with our updated VAT tax ID for our accounting department? Reference batch item 53.",
+    "category": "billing_question",
+    "priority": "medium",
+    "status": "waiting_customer",
+    "assigned_to": "agent_maria",
+    "tags": [
+      "invoice",
+      "vat"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari 18",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-1009-054",
+    "customer_email": "priya.nair@example.com",
+    "customer_name": "Priya Nair",
+    "subject": "Minor formatting suggestion for PDF receipts (#54)",
+    "description": "Just a minor suggestion for the billing receipt layout: aligning the subtotal column would make it easier to read. Reference batch item 54.",
+    "category": "billing_question",
+    "priority": "low",
+    "status": "resolved",
+    "assigned_to": "agent_sam",
+    "tags": [
+      "billing",
+      "cosmetic"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Edge 131",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1010-055",
+    "customer_email": "liam.oconnor@example.com",
+    "customer_name": "Liam O'Connor",
+    "subject": "Feature request: add dark mode enhancement (#55)",
+    "description": "It would be a great enhancement and nice to have a dark mode theme option for support agents working night shifts. Reference batch item 55.",
+    "category": "feature_request",
+    "priority": "low",
+    "status": "closed",
+    "assigned_to": null,
+    "tags": [
+      "enhancement",
+      "ui",
+      "dark-mode"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Mobile Safari",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1011-056",
+    "customer_email": "amelia.nowak@example.com",
+    "customer_name": "Amelia Nowak",
+    "subject": "Feature request: bulk CSV export for audit logs (#56)",
+    "description": "This is an important workflow need: please add a feature to export filtered audit logs directly to CSV format. Reference batch item 56.",
+    "category": "feature_request",
+    "priority": "high",
+    "status": "new",
+    "assigned_to": null,
+    "tags": [
+      "feature",
+      "export",
+      "csv"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Chrome 131",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-1012-057",
+    "customer_email": "lucas.silva@example.com",
+    "customer_name": "Lucas Silva",
+    "subject": "Suggestion: keyboard shortcuts for ticket triage (#57)",
+    "description": "Adding customizable keyboard shortcuts for assigning priority and status would speed up our support queue. Reference batch item 57.",
+    "category": "feature_request",
+    "priority": "medium",
+    "status": "in_progress",
+    "assigned_to": "agent_alex",
+    "tags": [
+      "productivity",
+      "shortcuts"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Firefox 133",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1013-058",
+    "customer_email": "nadia.hassan@example.com",
+    "customer_name": "Nadia Hassan",
+    "subject": "Bug report: data breach risk in shared filter URL (#58)",
+    "description": "Critical security bug report. Steps to reproduce: 1. Share filter link. Expected: private tickets hidden. Actual: cached preview visible. Reference batch item 58.",
+    "category": "bug_report",
+    "priority": "urgent",
+    "status": "waiting_customer",
+    "assigned_to": "agent_maria",
+    "tags": [
+      "bug",
+      "security",
+      "repro"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari 18",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1014-059",
+    "customer_email": "ethan.brooks@example.com",
+    "customer_name": "Ethan Brooks",
+    "subject": "Bug report: duplicate notifications sent on status change (#59)",
+    "description": "Important blocking bug report. Steps to reproduce: update ticket status twice. Expected: one email. Actual: four duplicate emails sent. Reference batch item 59.",
+    "category": "bug_report",
+    "priority": "high",
+    "status": "resolved",
+    "assigned_to": "agent_sam",
+    "tags": [
+      "bug",
+      "notifications"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Edge 131",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-1015-060",
+    "customer_email": "katya.shevchenko@example.com",
+    "customer_name": "Katya Shevchenko",
+    "subject": "Bug report: date picker resets timezone on save (#60)",
+    "description": "Steps to reproduce: select UTC+2 date and click save. Expected: saved date stays unchanged. Actual: shifts back by one day. Reference batch item 60.",
+    "category": "bug_report",
+    "priority": "medium",
+    "status": "closed",
+    "assigned_to": null,
+    "tags": [
+      "bug",
+      "timezone"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Mobile Safari",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1001-061",
+    "customer_email": "olena.kovalenko@example.com",
+    "customer_name": "Olena Kovalenko",
+    "subject": "Bug report: cosmetic alignment issue on footer (#61)",
+    "description": "Minor cosmetic defect. Steps to reproduce: resize window to 768px. Expected: centered links. Actual: right link wraps awkwardly. Reference batch item 61.",
+    "category": "bug_report",
+    "priority": "low",
+    "status": "new",
+    "assigned_to": null,
+    "tags": [
+      "bug",
+      "cosmetic",
+      "responsive"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Chrome 131",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1002-062",
+    "customer_email": "marcus.chen@example.com",
+    "customer_name": "Marcus Chen",
+    "subject": "Question about holiday support office hours (#62)",
+    "description": "Hello team, could you let us know your upcoming holiday schedule and general customer support availability hours? Reference batch item 62.",
+    "category": "other",
+    "priority": "medium",
+    "status": "in_progress",
+    "assigned_to": "agent_alex",
+    "tags": [
+      "general",
+      "hours"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Firefox 133",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-1003-063",
+    "customer_email": "sofia.rodriguez@example.com",
+    "customer_name": "Sofia Rodriguez",
+    "subject": "Partnership inquiry for annual community event (#63)",
+    "description": "We are organizing a developer meetup next quarter and would love to discuss a minor community sponsorship opportunity. Reference batch item 63.",
+    "category": "other",
+    "priority": "low",
+    "status": "waiting_customer",
+    "assigned_to": "agent_maria",
+    "tags": [
+      "community",
+      "inquiry"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari 18",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1004-064",
+    "customer_email": "david.patel@example.com",
+    "customer_name": "David Patel",
+    "subject": "Cannot login after 2FA password reset (#64)",
+    "description": "I can't access my account after resetting my password. The 2FA verification code never arrives and login fails repeatedly. Reference batch item 64.",
+    "category": "account_access",
+    "priority": "urgent",
+    "status": "resolved",
+    "assigned_to": "agent_sam",
+    "tags": [
+      "login",
+      "2fa",
+      "security"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Edge 131",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1005-065",
+    "customer_email": "hannah.miller@example.com",
+    "customer_name": "Hannah Miller",
+    "subject": "Account locked out on SSO login (#65)",
+    "description": "Our team is blocking on SSO authentication because multiple accounts were locked out unexpectedly this morning asap. Reference batch item 65.",
+    "category": "account_access",
+    "priority": "high",
+    "status": "closed",
+    "assigned_to": null,
+    "tags": [
+      "sso",
+      "locked-out"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Mobile Safari",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-1006-066",
+    "customer_email": "taras.melnyk@example.com",
+    "customer_name": "Taras Melnyk",
+    "subject": "Password reset link expired immediately (#66)",
+    "description": "When I click the password reset email link it says the token is expired. Please help me regain login access. Reference batch item 66.",
+    "category": "account_access",
+    "priority": "medium",
+    "status": "new",
+    "assigned_to": null,
+    "tags": [
+      "password",
+      "reset"
+    ],
+    "metadata": {
+      "source": "web_form",
+      "browser": "Chrome 131",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1007-067",
+    "customer_email": "claire.dubois@example.com",
+    "customer_name": "Claire Dubois",
+    "subject": "Minor typo on 2FA setup instructions (#67)",
+    "description": "Just a minor cosmetic note about the login recovery page: the backup code hint has a small typo in the helper text. Reference batch item 67.",
+    "category": "account_access",
+    "priority": "low",
+    "status": "in_progress",
+    "assigned_to": "agent_alex",
+    "tags": [
+      "2fa",
+      "docs"
+    ],
+    "metadata": {
+      "source": "email",
+      "browser": "Firefox 133",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-1008-068",
+    "customer_email": "kenji.tanaka@example.com",
+    "customer_name": "Kenji Tanaka",
+    "subject": "Production down with 500 internal server error (#68)",
+    "description": "Critical outage: our main dashboard is production down and every API request crashes with HTTP 500 timeout errors. Reference batch item 68.",
+    "category": "technical_issue",
+    "priority": "urgent",
+    "status": "waiting_customer",
+    "assigned_to": "agent_maria",
+    "tags": [
+      "outage",
+      "500-error",
+      "api"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Safari 18",
+      "device_type": "mobile"
+    }
+  },
+  {
+    "customer_id": "CUST-1009-069",
+    "customer_email": "priya.nair@example.com",
+    "customer_name": "Priya Nair",
+    "subject": "Webhook sync failing with connection timeout (#69)",
+    "description": "This is important and blocking our daily pipeline: outbound webhooks fail with a timeout and broken payload error. Reference batch item 69.",
+    "category": "technical_issue",
+    "priority": "high",
+    "status": "resolved",
+    "assigned_to": "agent_sam",
+    "tags": [
+      "webhook",
+      "timeout"
+    ],
+    "metadata": {
+      "source": "chat",
+      "browser": "Edge 131",
+      "device_type": "tablet"
+    }
+  },
+  {
+    "customer_id": "CUST-1010-070",
+    "customer_email": "liam.oconnor@example.com",
+    "customer_name": "Liam O'Connor",
+    "subject": "Mobile app crashes when exporting PDF report (#70)",
+    "description": "Whenever I generate a quarterly summary PDF the mobile app crashes with an unexpected error and closes. Reference batch item 70.",
+    "category": "technical_issue",
+    "priority": "medium",
+    "status": "closed",
+    "assigned_to": null,
+    "tags": [
+      "crash",
+      "pdf",
+      "mobile"
+    ],
+    "metadata": {
+      "source": "phone",
+      "browser": "Mobile Safari",
+      "device_type": "desktop"
+    }
+  }
+]

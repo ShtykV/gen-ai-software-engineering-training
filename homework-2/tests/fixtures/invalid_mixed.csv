@@ -1,0 +1,5 @@
+customer_id,customer_email,customer_name,subject,description,category,priority,status,tags,source,browser,device_type
+CUST-9001,valid.user@example.com,Valid User,Valid ticket subject,This is a completely valid ticket description.,technical_issue,high,new,api;ok,web_form,Chrome 131,desktop
+CUST-9002,not-an-email,Bad Email User,Email error case,This description is long enough to pass validation.,account_access,urgent,new,login,email,Firefox 133,desktop
+CUST-9003,short.desc@example.com,Short Desc,Short desc test,Too short,billing_question,medium,new,billing,web_form,Safari 18,mobile
+CUST-9004,bad.cat@example.com,Bad Enum User,Invalid category test,This description is valid but the category enum is invalid.,nonexistent_cat,medium,new,test,api,Edge 131,tablet

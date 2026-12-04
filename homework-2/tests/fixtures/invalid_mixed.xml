@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tickets>
+  <ticket>
+    <customer_id>CUST-9201</customer_id>
+    <customer_email>valid.xml@example.com</customer_email>
+    <customer_name>Valid XML User</customer_name>
+    <subject>Valid XML support ticket</subject>
+    <description>This XML ticket is completely valid and should be imported.</description>
+    <category>billing_question</category>
+    <priority>medium</priority>
+    <status>new</status>
+    <tags>
+      <tag>xml</tag>
+      <tag>billing</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <browser>Firefox 133</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-9202</customer_id>
+    <customer_email>bad-xml-email</customer_email>
+    <customer_name>Bad XML Email</customer_name>
+    <subject>Invalid email in XML</subject>
+    <description>This XML ticket has an invalid email address and must fail validation.</description>
+    <category>technical_issue</category>
+    <priority>high</priority>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-9203</customer_id>
+    <customer_email>bad.priority@example.com</customer_email>
+    <customer_name>Bad XML Priority</customer_name>
+    <subject>Invalid priority enum in XML</subject>
+    <description>This XML ticket has an unsupported priority enum value.</description>
+    <category>other</category>
+    <priority>super_critical</priority>
+  </ticket>
+</tickets>

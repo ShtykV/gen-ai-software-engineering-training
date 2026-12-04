@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tickets>
+  <ticket>
+    <customer_id>CUST-1011-071</customer_id>
+    <customer_email>amelia.nowak@example.com</customer_email>
+    <customer_name>Amelia Nowak</customer_name>
+    <subject>Slow loading spinner on analytics widget (#71)</subject>
+    <description>The charts panel takes around 8 seconds to load and occasionally logs a minor console warning during refresh. Reference batch item 71.</description>
+    <category>technical_issue</category>
+    <priority>low</priority>
+    <status>new</status>
+    <tags>
+      <tag>performance</tag>
+      <tag>analytics</tag>
+    </tags>
+    <metadata>
+      <source>web_form</source>
+      <browser>Chrome 131</browser>
+      <device_type>mobile</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1012-072</customer_id>
+    <customer_email>lucas.silva@example.com</customer_email>
+    <customer_name>Lucas Silva</customer_name>
+    <subject>Critical security concern: unauthorized charge on invoice (#72)</subject>
+    <description>There is a critical double charge on our company invoice and potential billing security issue. We need an urgent refund check. Reference batch item 72.</description>
+    <category>billing_question</category>
+    <priority>urgent</priority>
+    <status>in_progress</status>
+    <assigned_to>agent_alex</assigned_to>
+    <tags>
+      <tag>billing</tag>
+      <tag>refund</tag>
+      <tag>security</tag>
+    </tags>
+    <metadata>
+      <source>email</source>
+      <browser>Firefox 133</browser>
+      <device_type>tablet</device_type>
+    </metadata>
+  </ticket>
+  <ticket>
+    <customer_id>CUST-1013-073</customer_id>
+    <customer_email>nadia.hassan@example.com</customer_email>
+    <customer_name>Nadia Hassan</customer_name>
+    <subject>Invoice payment failed blocking subscription renewal (#73)</subject>
+    <description>Our corporate card payment was declined and it is blocking our enterprise subscription renewal asap. Reference batch item 73.</description>
+    <category>billing_question</category>
+    <priority>high</priority>
+    <status>waiting_customer</status>
+    <assigned_to>agent_maria</assigned_to>
+    <tags>
+      <tag>invoice</tag>
+      <tag>subscription</tag>
+    </tags>
+    <metadata>
+      <source>api</source>
+      <browser>Safari 18</browser>
+      <device_type>desktop</device_type>
+    </metadata>
+  </ticket>
+</tickets>

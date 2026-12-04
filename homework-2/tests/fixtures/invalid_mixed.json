@@ -1,0 +1,39 @@
+[
+  {
+    "customer_id": "CUST-9101",
+    "customer_email": "good.json@example.com",
+    "customer_name": "Good Json",
+    "subject": "Valid JSON ticket",
+    "description": "This JSON record has all valid fields and should import cleanly.",
+    "category": "feature_request",
+    "priority": "low",
+    "status": "new",
+    "tags": [
+      "json",
+      "valid"
+    ],
+    "metadata": {
+      "source": "api",
+      "browser": "Chrome 131",
+      "device_type": "desktop"
+    }
+  },
+  {
+    "customer_id": "CUST-9102",
+    "customer_email": "invalid-email-format",
+    "customer_name": "Invalid Email",
+    "subject": "Bad email in JSON",
+    "description": "This record fails because the customer email is not valid.",
+    "category": "account_access",
+    "priority": "urgent"
+  },
+  {
+    "customer_id": "CUST-9103",
+    "customer_email": "blank.subject@example.com",
+    "customer_name": "Blank Subject",
+    "subject": "   ",
+    "description": "Whitespace-only subject should be rejected by validation.",
+    "category": "bug_report",
+    "priority": "high"
+  }
+]
